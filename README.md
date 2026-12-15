@@ -2,9 +2,6 @@
 
 A unified digital campus platform built with Flutter, Firebase Authentication, and Cloud Firestore.
 
-## Developer
-* **Developer Name:** Gubba Nithish
-
 ## Features
 - **Role-Based Access & Authentication:**
   - Secure login, registration, and password reset powered by Firebase Authentication.
@@ -52,3 +49,4 @@ A unified digital campus platform built with Flutter, Firebase Authentication, a
   ```bash
   flutter build web --release
   ```
+* **Developed by:** Gubba Nithish
